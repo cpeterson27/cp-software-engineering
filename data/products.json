@@ -1,0 +1,34 @@
+{
+  "_note": "status: available | in-development. Never list a product as available until people can actually get it. kind: shopify-app | iphone-app | chrome-extension | web-app | saas | digital-download",
+  "kinds": {
+    "shopify-app": "Shopify app",
+    "iphone-app": "iPhone app",
+    "chrome-extension": "Chrome extension",
+    "web-app": "Web app",
+    "saas": "SaaS",
+    "digital-download": "Digital download"
+  },
+  "products": [
+    {
+      "id": "stockhaven",
+      "name": "Stockhaven",
+      "kind": "shopify-app",
+      "status": "in-development",
+      "summary": "Purchase orders, receiving, reorder suggestions and barcode labels for Shopify stores. A simpler replacement for Stocky.",
+      "url": "stockhaven/",
+      "cta": "See Stockhaven",
+      "logo": "assets/stockhaven-mark.svg",
+      "featured": true
+    },
+    {
+      "id": "freelance-clients-guide",
+      "name": "Zero-Capital Money Machine",
+      "kind": "digital-download",
+      "status": "available",
+      "summary": "A PDF system for landing your first freelance clients from $0: outreach scripts, AI prompts, pricing and a daily plan.",
+      "url": "resources/",
+      "cta": "View guide",
+      "logo": ""
+    }
+  ]
+}

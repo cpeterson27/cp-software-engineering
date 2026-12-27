@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cpeterson27.github.io/cp-software-engineering/sitemap.xml

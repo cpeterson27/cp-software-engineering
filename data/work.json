@@ -1,0 +1,33 @@
+{
+  "_note": "Selected work shown on the About page. Describe only what was really built; no invented clients or results.",
+  "work": [
+    {
+      "name": "Terry's Auto Service",
+      "type": "Business website, customer portal and admin dashboard",
+      "summary": "Appointment booking and rescheduling, customer accounts with email verification, invoices and expenses, a media gallery and transactional email for an independent auto service shop.",
+      "url": "https://terrysauto.shop",
+      "linkLabel": "terrysauto.shop"
+    },
+    {
+      "name": "Sparkle Bows",
+      "type": "Full-stack e-commerce platform",
+      "summary": "A custom online store for a hair bow brand, taken from hand sketches and wireframes to a finished, responsive site.",
+      "url": "https://sparklebows.shop",
+      "linkLabel": "sparklebows.shop"
+    },
+    {
+      "name": "Standing Break Reminder",
+      "type": "Chrome extension · contract work",
+      "summary": "A Chrome extension built for Sabi Ventures LLC that reliably reminds people to take movement breaks, keeping all settings and data on the user's own device.",
+      "url": "",
+      "linkLabel": ""
+    },
+    {
+      "name": "Stockhaven",
+      "type": "Our Shopify app · in development",
+      "summary": "Purchase orders, receiving, reorder suggestions and barcode labels for small Shopify stores.",
+      "url": "stockhaven/",
+      "linkLabel": "See Stockhaven"
+    }
+  ]
+}

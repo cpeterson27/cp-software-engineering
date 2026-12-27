@@ -1,0 +1,24 @@
+{
+  "_note": "Digital products sold elsewhere (Gumroad, etc.). Only list items people can buy right now.",
+  "resources": [
+    {
+      "id": "zero-capital-money-machine",
+      "name": "Zero-Capital Money Machine",
+      "subtitle": "AI Client Acquisition & Cashflow System",
+      "format": "PDF guide · 9 pages",
+      "price": "47",
+      "currency": "USD",
+      "url": "https://cpeterson0.gumroad.com/l/vzrrga",
+      "store": "Gumroad",
+      "summary": "A practical system for landing your first freelance clients when you start with $0.",
+      "includes": [
+        "Three beginner-friendly offers and a one-sentence pitch template",
+        "Ready-to-send outreach scripts for email, LinkedIn and DMs",
+        "Six copy-and-paste AI prompts",
+        "A full follow-up sequence and objection replies",
+        "Example pricing, a client tracker and a daily plan"
+      ],
+      "note": "30-day money-back guarantee through Gumroad. Educational guide, not a promise of income."
+    }
+  ]
+}

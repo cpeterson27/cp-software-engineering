@@ -1,0 +1,64 @@
+{
+  "services": [
+    {
+      "id": "software-engineering",
+      "name": "Full-stack software engineering",
+      "summary": "Front end, back end and database, planned as one system. React, TypeScript, Node.js and Python, built to be maintained after launch.",
+      "points": ["Architecture and technical planning", "React and TypeScript front ends", "Node.js and Python back ends"]
+    },
+    {
+      "id": "websites",
+      "name": "Website design and development",
+      "summary": "Fast, accessible business websites that explain what you do and make it easy for the right customers to reach you.",
+      "points": ["Responsive design", "Performance and accessibility", "Search-friendly structure"]
+    },
+    {
+      "id": "web-apps",
+      "name": "Custom web applications",
+      "summary": "Customer portals, booking systems, internal tools and dashboards that replace spreadsheets and manual steps.",
+      "points": ["Accounts and secure sign-in", "Admin dashboards", "Payments and invoicing"]
+    },
+    {
+      "id": "databases",
+      "name": "Database design and management",
+      "summary": "Data models that stay fast and correct as you grow, plus migrations and cleanup for the data you already have.",
+      "points": ["PostgreSQL, MySQL and MongoDB", "Schema design and migrations", "Imports, exports and cleanup"]
+    },
+    {
+      "id": "ai-automation",
+      "name": "AI integration and business automation",
+      "summary": "Practical AI and automation for repetitive work, with a person kept in the loop wherever accuracy matters.",
+      "points": ["OpenAI and Google Vertex AI", "Workflow and data-entry automation", "Document and image processing"]
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce and Shopify development",
+      "summary": "Shopify themes, custom features and apps, and custom stores with payments and shipping built in.",
+      "points": ["Shopify themes and Liquid", "Shopify apps and integrations", "Stripe payments and shipping"]
+    },
+    {
+      "id": "apis",
+      "name": "API development and integrations",
+      "summary": "Connect the tools you already pay for, or give your product a clean, documented API of its own.",
+      "points": ["REST APIs", "Third-party integrations", "Webhooks and syncing"]
+    },
+    {
+      "id": "branding",
+      "name": "Graphic design and branding",
+      "summary": "Logos, visual identity and marketing graphics that look consistent everywhere your business shows up.",
+      "points": ["Logo and identity", "Brand guidelines", "Social and marketing graphics"]
+    },
+    {
+      "id": "ux",
+      "name": "UI/UX design",
+      "summary": "Interfaces planned around what your users are trying to get done, designed before a line of code is written.",
+      "points": ["User flows and wireframes", "Interface design", "Design systems"]
+    }
+  ],
+  "process": [
+    { "name": "Tell us about the project", "text": "Send a short written brief through the inquiry form. No sales call needed." },
+    { "name": "Get a clear proposal", "text": "You receive a written scope, timeline and fixed price before any work starts." },
+    { "name": "Build and review", "text": "We build in stages and share progress you can click through, so there are no surprises." },
+    { "name": "Launch and hand over", "text": "Your project goes live with the code, accounts and documentation in your name." }
+  ]
+}

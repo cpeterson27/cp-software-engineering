@@ -1,0 +1,29 @@
+{
+  "name": "CP Software Engineering",
+  "shortName": "CP",
+  "baseUrl": "https://cpeterson27.github.io/cp-software-engineering/",
+  "email": "cpeterson.dev@gmail.com",
+  "location": "Sacramento, California",
+  "founder": "Cassandra Peterson",
+  "tagline": "Software products and engineering for growing businesses",
+  "description": "CP Software Engineering is an independent technology studio in Sacramento. We build our own software products and take on a limited number of client projects in web development, custom applications, Shopify and AI automation.",
+  "bookCall": {
+    "label": "Book a free 15-minute call",
+    "url": "https://calendly.com/cpeterson-dev/free-call"
+  },
+  "_linksNote": "Only add links that are verified and live. Set show to false to hide a link without deleting it.",
+  "links": [
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/cassandrapeterson-software-engineer/", "show": true },
+    { "id": "github", "label": "GitHub", "url": "https://github.com/cpeterson27", "show": true },
+    { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/cassiedevgirl/", "show": true },
+    { "id": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@cassie_peterson_", "show": true },
+    { "id": "facebook", "label": "Facebook", "url": "https://www.facebook.com/cassie.peterson.355914", "show": true },
+    { "id": "behance", "label": "Behance", "url": "https://www.behance.net/cassandrapeterson", "show": true },
+    { "id": "gumroad", "label": "Gumroad", "url": "https://cpeterson0.gumroad.com/", "show": true },
+    { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/Cassandra_Peterson", "show": true },
+    { "id": "pinterest", "label": "Pinterest", "url": "", "show": false },
+    { "id": "google", "label": "Google Business Profile", "url": "", "show": false },
+    { "id": "shopify-app-store", "label": "Shopify App Store", "url": "", "show": false },
+    { "id": "app-store", "label": "Apple App Store", "url": "", "show": false }
+  ]
+}
