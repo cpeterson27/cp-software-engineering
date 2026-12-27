@@ -85,6 +85,7 @@ function layout({ active, path, title, description, body, jsonld = [], og = "ass
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="p:domain_verify" content="7d60d6d0a69185e6022ba113277d2277">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
