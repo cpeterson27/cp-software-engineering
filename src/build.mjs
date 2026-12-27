@@ -73,8 +73,8 @@ function footer(rel) {
 </footer>`;
 }
 
-function layout({ active, path, title, description, body, jsonld = [], og = "assets/og/og-default.png", depth = 1, headExtra = "" }) {
-  const rel = depth === 0 ? "" : "../".repeat(depth);
+function layout({ active, path, title, description, body, jsonld = [], og = "assets/og/og-default.png", depth = 1, headExtra = "", relOverride }) {
+  const rel = relOverride ?? (depth === 0 ? "" : "../".repeat(depth));
   const url = site.baseUrl + path;
   const fullTitle = title === site.name ? `${site.name} | ${site.tagline}` : `${title} | ${site.name}`;
   const ld = jsonld.length
@@ -492,7 +492,8 @@ ${read("src/content/stockhaven-privacy.html")}
 page("404.html", {
   active: "", path: "404.html", title: "Page not found", depth: 0,
   description: "This page could not be found.",
-  headExtra: `<meta name="robots" content="noindex">\n<base href="/cp-software-engineering/">\n`,
+  headExtra: `<meta name="robots" content="noindex">\n`,
+  relOverride: "/cp-software-engineering/",
   body: (rel) => `
 <section class="page-hero"><div class="wrap narrow">
   <p class="eyebrow mono">404</p><h1>This page doesn't exist.</h1>
