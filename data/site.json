@@ -21,8 +21,8 @@
     { "id": "behance", "label": "Behance", "url": "https://www.behance.net/cassandrapeterson", "show": true },
     { "id": "gumroad", "label": "Gumroad", "url": "https://cpeterson0.gumroad.com/", "show": true },
     { "id": "linktree", "label": "Linktree", "url": "https://linktr.ee/Cassandra_Peterson", "show": true },
-    { "id": "pinterest", "label": "Pinterest", "url": "", "show": false },
-    { "id": "google", "label": "Google Business Profile", "url": "", "show": false },
+    { "id": "pinterest", "label": "Pinterest", "url": "https://www.pinterest.com/CassandraPetersonDesigns/", "show": true },
+    { "id": "google", "label": "Google", "url": "https://share.google/89kXy7nFSUdQTkaYS", "show": true },
     { "id": "shopify-app-store", "label": "Shopify App Store", "url": "", "show": false },
     { "id": "app-store", "label": "Apple App Store", "url": "", "show": false }
   ]
